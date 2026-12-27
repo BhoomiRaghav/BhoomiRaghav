@@ -29,11 +29,3 @@
 
 <p><strong>AI/ML Undergraduate · Gurugram, India</strong></p>
 
-<p>
-  I build things, explore ideas, and experiment with intelligent systems.<br />
-  Currently pursuing my B.Tech in Computer Science &amp; Engineering (AI &amp; ML),<br />
-  drawn to machine learning, thoughtful software, and open source.
-</p>
-
-<p><em>Worlds Within.</em></p>
-
